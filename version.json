@@ -1,9 +1,9 @@
 {
-    "versionCode":  10302,
-    "versionName":  "1.3.2",
-    "notes":  "新增保活向导（逐项检查权限并一键跳转）+ 发测试通知按钮",
+    "versionCode":  10303,
+    "versionName":  "1.3.3",
+    "notes":  "补齐「立即重新同步」按钮（上一版漏实装）；新增自动修复：检测到状态时间戳跑未来时自动清零，解决对方一直不更新",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.2.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.2.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.3.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.3.apk"
             }
 }
