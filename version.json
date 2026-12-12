@@ -3,7 +3,7 @@
     "versionName":  "1.3.0",
     "notes":  "名字恢复自然排版；状态标签改彩色胶囊；新增工作吃饭、看剧游戏分开；图片走附件通道更清晰可点开；检查更新支持镜像回退并显示进度",
     "apk":  {
-                "z":  "https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.0.apk",
-                "l":  "https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.0.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.0.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.0.apk"
             }
 }
