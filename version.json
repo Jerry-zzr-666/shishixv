@@ -1,0 +1,9 @@
+{
+    "versionCode":  10200,
+    "versionName":  "1.2.0",
+    "notes":  "改名知时叙；紧急状态锁屏横幅；特殊状态更显眼；名字浅色加空格；留言可选择通知；支持发一张小图",
+    "apk":  {
+                "z":  "https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.2.0.apk",
+                "l":  "https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.2.0.apk"
+            }
+}
