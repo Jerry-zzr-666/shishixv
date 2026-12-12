@@ -1,9 +1,9 @@
 {
-    "versionCode":  10304,
-    "versionName":  "1.3.4",
-    "notes":  "自动恢复：5分钟收不到任何消息自动全量重同步；设置里新增「最近收到消息」时间，便于判断是没收到还是没显示",
+    "versionCode":  10305,
+    "versionName":  "1.3.5",
+    "notes":  "修复重连风暴：hello/sync_req 60秒节流，重连退避3-60秒，避免被ntfy限流后卡死",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.4.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.4.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.5.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.5.apk"
             }
 }
