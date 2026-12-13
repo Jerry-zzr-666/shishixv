@@ -1,9 +1,9 @@
 {
-    "versionCode":  10308,
-    "versionName":  "1.3.8",
-    "notes":  "这次三件事：\n· 设置 → 常驻显示 → 悬浮窗，新增「悬浮窗透明度」滑块，拖到舒服的位置松手就生效\n· 状态里的留言在状态结束后不再消失，会留在状态卡里显示「上次状态留言：…」\n· 通知图标：你那台如果还是旧图标，是系统缓存了应用图标——先确认版本已是 v1.3.8，\n  再重启一次手机就会刷新；设置里也能点「🔄 刷新通知图标」重新发一条试试",
+    "versionCode":  10309,
+    "versionName":  "1.3.9",
+    "notes":  "这次四件事：\n· 卡片透明度改成滑块，最低 20%，可以透到几乎只剩背景图\n· 相册背景画质提升：保存 2160/画质 92，显示不再被砍成一半（内置壁纸也变清楚）\n  ⚠ 以前选过的相册背景要「重新选一次」才会变清晰\n· 悬浮窗：头像和文字跟着透明度一起变淡；新增「悬浮窗大小」70%–160%\n· 小人模式：点一下会弹开一张信息卡（状态 + 状态留言），长按才进 App；\n  来消息时小人旁边冒一颗小气泡，3.5 秒后消失",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.8.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.8.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.9.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.9.apk"
             }
 }
