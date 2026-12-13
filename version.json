@@ -1,9 +1,9 @@
 {
-    "versionCode": 10404,
-    "versionName": "1.4.4",
-    "notes": "保持 1.4 系列（暂不用自建中转）。这版把后台消耗压到最低：\n· 握手从 10 分钟一次放宽到 30 分钟一次\n· 不再自动「要快照」，日常补消息靠长连接自带的游标\n· 被限流期间完全不发请求，等服务器给的时间再补发\n· 待发送队列按 Retry-After 重试，限流一解除立刻补发\n· 后台守护会显示「中转正在限流，约 N 分钟」\n状态/留言依然是长连接实时推送，这版没有动实时链路。",
-    "apk": {
-        "z": "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.4.apk",
-        "l": "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.4.apk"
-    }
+    "versionCode":  10405,
+    "versionName":  "1.4.5",
+    "notes":  "这批改动（仍留在 1.4 线，没有自建中转）：\n· 深色模式：设置 → 外观 → 跟随系统 / 浅色 / 深色，三页和弹窗、悬浮窗都会跟着变\n· 相册背景：长按缩略图可以单独删除某一张，删完自动补位/回默认\n· 小人信息卡：跟着悬浮窗透明度一起变淡、拖动小人时盒子跟着走，改成了「思考泡泡」的圆润造型\n· 自己页「我此刻的状态」现在会显示状态里的留言\n· 「马上要让 ta 看到的」卡片透明度会跟着「卡片透明度」滑块变化\n· 状态新增：写作业 📓、走路 👣、dating 💞、drinking 🍻；默认只显示 4 行，可展开\n· 感受新增：困 😪、想吐 🤢、醉 🥴、游离 💫、压力 😣\n· 特殊状态和感受显示时带上前面的表情\n· 留言支持回复：点「↩ 回复」，输入框上方出现引用条，发出后对方能看到引用的原话\n· 输入框下面多了「😊 表情」面板（常用 / 表情 / 爱心手势，点一下插到光标处）\n· 修掉「对方刚更新状态时进一次 App 弹一次」的重复提醒",
+    "apk":  {
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.5.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.5.apk"
+            }
 }
