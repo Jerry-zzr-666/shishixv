@@ -1,9 +1,9 @@
 {
-    "versionCode":  10403,
-    "versionName":  "1.4.3",
-    "notes":  "· 打开 App 时会在后台自动检查更新（12 小时最多一次，同一版本只提醒一次），\n  发现新版顶部滑一条横幅，点一下就能下载覆盖安装，数据不丢\n· 多个镜像各有缓存，现在会同时比较几份清单，取版本号最新的那份，\n  不会被旧缓存挡住（之前出现过镜像还缓存着旧版本的情况）\n· 没填「更新地址」不会查、也不会打扰\n· 包含 1.4.1 的全部修复：状态更新仍是长连接实时推送、断线最长等 20 秒、\n  后台消息量大幅减少、被限流时按服务器给的时间退避\n装上这版之后，以后就不用再手动找安装包了。",
+    "versionCode":  10404,
+    "versionName":  "1.4.4",
+    "notes":  "两台都已经是「收得到」的状态了（她那台最近收到 19:19，你那台 19:18），\n现在只剩她那台的「发送」被中转限流挡住（HTTP 429，服务器给的时间是 12 分钟）。\n\n这版继续把背景消息压到最低：\n· 握手（hello）从 10 分钟一次放宽到 30 分钟一次\n· 不再自动「要快照」——日常补消息靠长连接自带的 since 游标，够用且省额度\n· 被限流期间完全不尝试发送（不再每次都去撞 429 刷日志）\n· 待发送队列的重试时间会跟着服务器的 Retry-After 走，限流一解除就立刻补发\n· 后台守护会更清楚地写「中转正在限流，约 N 分钟后自动重试」\n正常两个人用（一天几十条状态/留言）离额度上限还有很大余量。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.3.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.3.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.4.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.4.apk"
             }
 }
