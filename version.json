@@ -1,9 +1,9 @@
 {
-    "versionCode":  10312,
-    "versionName":  "1.3.12",
-    "notes":  "这版修「她发了、我这边和服务器都没收到」：\n· 新增「待发送队列」：没连上 / 发送失败的消息不再被悄悄丢掉，\n  会先存下来，连上（或每 30 秒）自动补发，最多排 50 条\n· 发留言时如果消息进了队列，会提示「还没连上，已排队，连上会自动发出」\n· 后台守护新增「待发送（连上会自动补发）」一行，能直接看到有没有积压\n· 事件日志会记「发出失败，已排队」「补发成功 N 条」\n升级后：两台都更新，然后各自看一下「待发送」是不是 0、再互发一条试试。",
+    "versionCode":  10400,
+    "versionName":  "1.4.0",
+    "notes":  "找到了：是中转（ntfy）在按 IP 限流，返回 HTTP 429。\n两个人在同一个网络出口，额度是共享的，而我们的 App 一直在偷偷发很多消息。\n\n这版做的：\n· 握手（hello/要快照）从「每次重连都发」改成「10 分钟最多一次」，并且记在本地，\n  进程被系统杀掉重启也不会重复发\n· 「要快照」1 分钟最多一次；收到的快照最多带 5 条留言（以前 20 条 = 20 次发布），\n  5 分钟最多回一次\n· 紧急状态重发从 20/45 秒放宽到 60/120 秒\n· 兜底轮询从 60 秒放宽到 120 秒\n· 收到 429 会读服务器的 Retry-After，期间直接暂停发送，不再「越试越严重」\n· 待发送队列改成指数退避重试（30s→60s→…最多 10 分钟），限流解除后自动补发\n· 后台守护显示「⚠️ 中转正在限流，约 N 秒后自动重试」和「待发送 N 条」\n升级后等 10~60 分钟让额度恢复，再互发一条试试。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.12.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.12.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.0.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.0.apk"
             }
 }
