@@ -1,9 +1,9 @@
 {
-    "versionCode":  10401,
-    "versionName":  "1.4.1",
-    "notes":  "状态更新依然是实时的，这一版只是把「恢复速度」调回来了：\n· 状态/留言改动的发送是一条消息，走动的是长连接推送（不是轮询），\n  正常情况下 1 秒内到对方手机——这次没有动这条链路\n· 断线重连的最长等待从 60 秒降到 20 秒（网络抖一下也能很快恢复）\n· 被限流时按服务器给的 Retry-After 等，不再越试越亏\n· 握手从「10 分钟一次 hello + 要快照」减到「10 分钟一次 hello，\n  只有一条都没收到时才要一次快照」→ 后台消息减少一半以上\n· 后台守护的「最近收到消息」会显示「（N 秒前）」，可以自己确认实时性\n另外：设置 → 配对 → 中转服务器 可以改地址，想彻底摆脱公共中转的限额，\n可以用自己的电脑/服务器跑一个 ntfy（我也可以给你写一键脚本）。",
+    "versionCode":  10402,
+    "versionName":  "1.4.2",
+    "notes":  "自动更新来了：\n· 打开 App 时会在后台顺手检查一次更新（12 小时最多一次，同一个版本只提醒一次）\n· 发现新版本时，顶部会滑出一条「发现新版本 vX.Y.Z」——点一下就能下载并覆盖安装，\n  数据（留言/状态/配对/背景）都不会丢\n· GitHub 直链不通时会自动换镜像再试（jsDelivr → gh-proxy → ghproxy.net）\n· 没设置「更新地址」的话不会查，也不会有任何打扰\n· 另外：后台守护的「最近收到消息」现在会显示「（N 秒前）」，可以自己确认实时性\n先把这版装上（装上之后就不用再手动找安装包了）。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.1.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.1.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.2.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.2.apk"
             }
 }
