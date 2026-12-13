@@ -1,9 +1,9 @@
 {
-    "versionCode":  10404,
-    "versionName":  "1.4.4",
-    "notes":  "两台都已经是「收得到」的状态了（她那台最近收到 19:19，你那台 19:18），\n现在只剩她那台的「发送」被中转限流挡住（HTTP 429，服务器给的时间是 12 分钟）。\n\n这版继续把背景消息压到最低：\n· 握手（hello）从 10 分钟一次放宽到 30 分钟一次\n· 不再自动「要快照」——日常补消息靠长连接自带的 since 游标，够用且省额度\n· 被限流期间完全不尝试发送（不再每次都去撞 429 刷日志）\n· 待发送队列的重试时间会跟着服务器的 Retry-After 走，限流一解除就立刻补发\n· 后台守护会更清楚地写「中转正在限流，约 N 分钟后自动重试」\n正常两个人用（一天几十条状态/留言）离额度上限还有很大余量。",
+    "versionCode":  10500,
+    "versionName":  "1.5.0",
+    "notes":  "这版把「自建中转」做进 App 了，不用改代码就能切：\n· 设置 → 配对 新增：主用 / 备用 中转地址、账号密码（自建开了鉴权才需要）\n· 「🔧 自建中转」向导：填地址 → 自动测连通性（显示毫秒）→ 一键切换\n· 主用连续 3 次连不上 → 自动切到备用（默认 https://ntfy.sh），恢复后自动切回\n· 「↩ 恢复公共中转」一键回退\n· 连接测试会显示延迟毫秒数；自检里会标出当前在用主用还是备用\n部署自建中转的脚本和说明书在 tools/relay/（Ubuntu 上一条命令起 ntfy）。\n如果你暂时不想买服务器：先观察两天，只要不再出现 HTTP 429，公共中转就够用。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.4.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.4.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.5.0.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.5.0.apk"
             }
 }
