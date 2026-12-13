@@ -1,9 +1,9 @@
 {
-    "versionCode":  10402,
-    "versionName":  "1.4.2",
-    "notes":  "自动更新来了：\n· 打开 App 时会在后台顺手检查一次更新（12 小时最多一次，同一个版本只提醒一次）\n· 发现新版本时，顶部会滑出一条「发现新版本 vX.Y.Z」——点一下就能下载并覆盖安装，\n  数据（留言/状态/配对/背景）都不会丢\n· GitHub 直链不通时会自动换镜像再试（jsDelivr → gh-proxy → ghproxy.net）\n· 没设置「更新地址」的话不会查，也不会有任何打扰\n· 另外：后台守护的「最近收到消息」现在会显示「（N 秒前）」，可以自己确认实时性\n先把这版装上（装上之后就不用再手动找安装包了）。",
+    "versionCode":  10403,
+    "versionName":  "1.4.3",
+    "notes":  "· 打开 App 时会在后台自动检查更新（12 小时最多一次，同一版本只提醒一次），\n  发现新版顶部滑一条横幅，点一下就能下载覆盖安装，数据不丢\n· 多个镜像各有缓存，现在会同时比较几份清单，取版本号最新的那份，\n  不会被旧缓存挡住（之前出现过镜像还缓存着旧版本的情况）\n· 没填「更新地址」不会查、也不会打扰\n· 包含 1.4.1 的全部修复：状态更新仍是长连接实时推送、断线最长等 20 秒、\n  后台消息量大幅减少、被限流时按服务器给的时间退避\n装上这版之后，以后就不用再手动找安装包了。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.2.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.2.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.3.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.3.apk"
             }
 }
