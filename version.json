@@ -1,9 +1,9 @@
 {
-    "versionCode":  10311,
-    "versionName":  "1.3.11",
-    "notes":  "这一版专门为了查「连上了却不收/掉线」：\n· 自动记录崩溃：真崩了会把堆栈存下来，下次自检直接看到（不用连电脑）\n· 记录「App 启动 / 守护服务启动·销毁」：一眼看出是不是被系统反复杀后台\n· 「中继自检」弹窗可以一键复制全文，直接发给我\n· 后台守护顶部加醒目提示：没允许「忽略电池优化」时，国产系统会反复杀 App\n  —— 荣耀/小米请务必点一次允许，这是反复掉线的主因\n· 另外：如果你已经能看到对方的状态和留言，说明接收已经通了；\n  「连不上」多半是后台被杀后重连的那几秒",
+    "versionCode":  10312,
+    "versionName":  "1.3.12",
+    "notes":  "这版修「她发了、我这边和服务器都没收到」：\n· 新增「待发送队列」：没连上 / 发送失败的消息不再被悄悄丢掉，\n  会先存下来，连上（或每 30 秒）自动补发，最多排 50 条\n· 发留言时如果消息进了队列，会提示「还没连上，已排队，连上会自动发出」\n· 后台守护新增「待发送（连上会自动补发）」一行，能直接看到有没有积压\n· 事件日志会记「发出失败，已排队」「补发成功 N 条」\n升级后：两台都更新，然后各自看一下「待发送」是不是 0、再互发一条试试。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.11.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.11.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.12.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.12.apk"
             }
 }
