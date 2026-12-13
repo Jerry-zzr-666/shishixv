@@ -1,9 +1,9 @@
 {
-    "versionCode":  10305,
-    "versionName":  "1.3.5",
-    "notes":  "修复重连风暴：hello/sync_req 60秒节流，重连退避3-60秒，避免被ntfy限流后卡死",
+    "versionCode":  10306,
+    "versionName":  "1.3.6",
+    "notes":  "通知现在会「跳出来」了：\n· 对方改状态 / 留言 / 发想法时，屏幕顶部滑出一张卡片，点一下直接进 App\n· 锁屏或没给权限时自动改成系统横幅通知，不会漏\n· 以前「想法」和「状态」根本不弹横幅，这次修好了\n· 设置 → 通知 里新增「🔔 测试弹窗」，不用等对方就能验证\n装好后请去设置里点一次「测试弹窗」，并按提示允许「显示在其他应用上层」。",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.5.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.5.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.3.6.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.3.6.apk"
             }
 }
