@@ -1,9 +1,9 @@
 {
-    "versionCode":  10405,
-    "versionName":  "1.4.5",
-    "notes":  "这批改动（仍留在 1.4 线，没有自建中转）：\n· 深色模式：设置 → 外观 → 跟随系统 / 浅色 / 深色，三页和弹窗、悬浮窗都会跟着变\n· 相册背景：长按缩略图可以单独删除某一张，删完自动补位/回默认\n· 小人信息卡：跟着悬浮窗透明度一起变淡、拖动小人时盒子跟着走，改成了「思考泡泡」的圆润造型\n· 自己页「我此刻的状态」现在会显示状态里的留言\n· 「马上要让 ta 看到的」卡片透明度会跟着「卡片透明度」滑块变化\n· 状态新增：写作业 📓、走路 👣、dating 💞、drinking 🍻；默认只显示 4 行，可展开\n· 感受新增：困 😪、想吐 🤢、醉 🥴、游离 💫、压力 😣\n· 特殊状态和感受显示时带上前面的表情\n· 留言支持回复：点「↩ 回复」，输入框上方出现引用条，发出后对方能看到引用的原话\n· 输入框下面多了「😊 表情」面板（常用 / 表情 / 爱心手势，点一下插到光标处）\n· 修掉「对方刚更新状态时进一次 App 弹一次」的重复提醒",
+    "versionCode":  10406,
+    "versionName":  "1.4.6",
+    "notes":  "· 选项框统一成同一套大小，自定义项不再比内置项小一号\n· 展开后不会再出现重复的选项（以前手加的 dating / drinking / 走路 会自动去重）\n· 所有选项（含新加的状态、特殊状态、感受、自定义）都能填一句备注\n· 新状态：🛠 做项目\n· 状态下面可以加一张图片，ta 那边一眼看到\n· 状态里的留言更显眼了；不会再混进下面的留言列表，状态一结束就消失\n· 新增「请 ta 批准」：发个请求，ta 的通知栏会一直挂着待办，通过 / 不通过还能留理由\n· 表情面板变多行了，表情也多了不少\n· 壁纸最多可以存 30 张；再选是往后累加，不会再把之前的覆盖掉\n· 修复：深色模式下输入框发白、按钮太亮、选中的标签页刺眼\n· 修复：ta 的想法没有显示日期\n· 修复：桌面悬浮小人的信息卡圆角和「思考泡泡」尾巴\n· 更新完第一次打开会显示这份说明（以后每个版本都会）",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.5.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.5.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.6.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.6.apk"
             }
 }
