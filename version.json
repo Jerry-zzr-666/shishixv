@@ -1,9 +1,9 @@
 {
-    "versionCode":  10413,
-    "versionName":  "1.4.13",
-    "notes":  "· 审批：请求走会响的新通道并常驻；对方通过/不通过 + 理由会真的发系统通知（App 外也能看到）\n· 审批：每条审批独立通知，不再误清/重复弹旧请求；审批卡片可以折叠和删除\n· 休息切换会专门通知：「☕ ta 去休息了 / 原状态：…」「ta 休息结束了」，不再被 30 秒节流吞掉\n· 桌面小组件和小人状态框都显示副状态（休息时「原状态：…」）\n· 状态记录不再出现一分钟内几十条碎片（加删感受不切段；60 秒内的来回抖动自动合并，旧记录也会迁移清理）\n· 未读留言第一次看到时顶部有「N 条未读留言」提示 + 「— 以下为已读 —」分隔线，底部「留言」标签带红点\n· 表情面板改为每行 8 格，不再横向排丢、可上下滚\n· 删掉活动「看剧」；感受新增「急」「红温」\n· 通知记录补上审批请求/结果的记录；设置→通知自检新增「审批通道」状态",
+    "versionCode":  10414,
+    "versionName":  "1.4.14",
+    "notes":  "· 审批请求现在和留言一样：亮屏解锁时弹出自绘弹窗 + 小人气泡，同时常驻通知栏；重连不再重弹旧审批\n· 审批记录默认显示 3 条 + 「展开全部」；发起审批的按钮改成「申请」，可以附一张图片\n· 点「确定」发布状态就一定通知对方（内容没变也会提醒）；静默加删感受仍然不吵\n· 状态选项按使用频率自动排序，越常用的越靠前\n· 状态统计点日期可打开日历选任意一天\n· 相册里已经选作背景的图再选会提示，不再重复添加\n· 在表情面板里滑动只滚表情，不再拖动整页\n· 特殊日子（生日 / 纪念日 / 整百天 / 节日）恋人页顶部有庆祝装饰，点一下可收起\n· 通知记录里重复到达的日志 5 分钟只记一条，不再刷屏",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.13.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.13.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.14.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.14.apk"
             }
 }
