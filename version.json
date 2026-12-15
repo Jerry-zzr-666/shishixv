@@ -1,9 +1,9 @@
 {
-    "versionCode":  10416,
-    "versionName":  "1.4.16",
-    "notes":  "· 修：选项胶囊跑到边框外——自动换行算上了每项之间的间距\n· 修：表情面板在面板内可以正常滚动了（触摸不再被外层页面抢走），仍限高可滚\n· 修：选「状态结束后展示」的留言不再提前出现——改/重发状态不会放出来，只有结束状态才放\n· 新：留言「收到」回执——收件人点「收到」，原发送者会收到通知「ta 收到了你的留言」\n· 新：每条未读留言 / 想法前有「● 新」红点，看过一次就消失\n· 新：特殊日子整页庆祝——对称庆祝横幅（寄语 / 在一起第几天 / 彩饰）、整屏半透明彩带不断飘落、点按钮炸彩纸、标题 🎉 知时叙 🎊\n· 调整：恋人页留言的「展开全部 / 收起」挪到列表上方\n\n—— 1.4.15 的主要更新 ——\n· 修：状态统计漏掉「正在进行中」的那一段\n· 通知记录新增「发出」记录：状态 / 留言 / 想法 / 审批 / 图片留言\n· 选项按使用频率排序，点「确定」发布时才记一次次数\n· 状态确认栏点「确定」后留言和图片默认清空\n· 留言加图立刻显示预览；通知记录加入版本更新；检查更新带时间戳避开缓存",
+    "versionCode":  10417,
+    "versionName":  "1.4.17",
+    "notes":  "· 修：特殊日子庆祝漏了「在一起满 N 个月」和「第 N 天」——现在和恋人页纪念日卡用同一套里程碑口径（周年 / 满月 / 第 N 天都会出现庆祝装饰）\n· 满月当天横幅寄语：「又满一个月啦」+ 在一起第 N 天",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.16.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.16.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.17.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.17.apk"
             }
 }
