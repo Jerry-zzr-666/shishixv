@@ -1,9 +1,9 @@
 {
-    "versionCode":  10417,
-    "versionName":  "1.4.17",
-    "notes":  "· 修：特殊日子庆祝漏了「在一起满 N 个月」和「第 N 天」——现在和恋人页纪念日卡用同一套里程碑口径（周年 / 满月 / 第 N 天都会出现庆祝装饰）\n· 满月当天横幅寄语：「又满一个月啦」+ 在一起第 N 天",
+    "versionCode":  10418,
+    "versionName":  "1.4.18",
+    "notes":  "· 日志：每一个按钮点击（自动记「点击：按钮文字」）、切换页面、自动行为都写进通知记录\n· 感受新增「饿」「冷」\n· 新：留言可勾「要对方确认收到」——勾了才出现「收到」按钮，不勾就没有；对方点了会通知你\n· 特殊日子的装饰不再能关闭（去掉「点一下收起」）；彩饰和标题图案改成左右对称\n· 修：「状态结束后再展示」的留言发出时不再立刻提醒；状态结束或切换状态时才放出来并提醒\n· 设置里「最近收到消息」的「（N 秒前）」每秒实时跳动（其他地方的时间显示不变）\n\n—— 1.4.17 的主要更新 ——\n· 修：特殊日子庆祝漏了「在一起满 N 个月」和「第 N 天」",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.17.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.17.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.18.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.18.apk"
             }
 }
