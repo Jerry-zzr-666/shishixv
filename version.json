@@ -1,9 +1,9 @@
 {
-    "versionCode":  10419,
-    "versionName":  "1.4.19",
-    "notes":  "· 留言开关文案改为「✅ 要对方收到」\n· 修：「状态结束后再展示」的留言放出来时，按时间先后一条一条弹出自绘弹窗（不再只弹一条或被节流吞掉）\n· 调整：每次发布状态后「现在更方便被打扰吗」开关默认回到打开（方便被打扰）\n· 修：审批完对方的请求后，自己这边不会再弹出上一次「对方通过/没通过你的审批」的旧结果横幅\n· 特殊日子：标题两边都是 🎊（🎊 知时叙 🎊）；彩带里加入了狗骨头 🦴\n\n—— 1.4.18 的主要更新 ——\n· 按钮点击/切页/自动行为都写进通知记录；感受新增「饿」「冷」\n· 留言可勾「要对方收到」；特殊日子装饰不可关闭且对称；「状态结束后再展示」修复\n· 设置里「最近收到消息」的秒数每秒跳动",
+    "versionCode":  10420,
+    "versionName":  "1.4.20",
+    "notes":  "· 修：审批配图选完会显示缩略图；带图审批改走附件通道，能发出去了（之前图片塞在消息正文里超过中转上限）\n· 修：状态结束后放出的多条留言，小人旁的提示气泡也按先后顺序一条条冒（不再只显示最后一条）\n· 修：深色模式下「💛 想对你说」关怀卡不再变成看不清的白块（跟随主题底色）\n· 调整：「ta 的想法」和「我的想法」的展开 / 收起都移到列表上方\n· 新：我发出紧急状态后，自己屏幕上也会弹窗提醒（每轮重发续上），直到对方回应才消失\n\n—— 1.4.19 的主要更新 ——\n· 留言开关文案「✅ 要对方收到」；状态结束后留言按先后顺序逐条弹窗\n· 每次发布状态后「现在更方便被打扰吗」默认回到打开；审批旧结果横幅不再弹\n· 特殊日子标题 🎊 知时叙 🎊 + 彩带加狗骨头 🦴",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.19.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.19.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.20.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.20.apk"
             }
 }
