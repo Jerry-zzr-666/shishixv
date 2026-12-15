@@ -1,9 +1,9 @@
 {
-    "versionCode":  10414,
-    "versionName":  "1.4.14",
-    "notes":  "· 审批请求现在和留言一样：亮屏解锁时弹出自绘弹窗 + 小人气泡，同时常驻通知栏；重连不再重弹旧审批\n· 审批记录默认显示 3 条 + 「展开全部」；发起审批的按钮改成「申请」，可以附一张图片\n· 点「确定」发布状态就一定通知对方（内容没变也会提醒）；静默加删感受仍然不吵\n· 状态选项按使用频率自动排序，越常用的越靠前\n· 状态统计点日期可打开日历选任意一天\n· 相册里已经选作背景的图再选会提示，不再重复添加\n· 在表情面板里滑动只滚表情，不再拖动整页\n· 特殊日子（生日 / 纪念日 / 整百天 / 节日）恋人页顶部有庆祝装饰，点一下可收起\n· 通知记录里重复到达的日志 5 分钟只记一条，不再刷屏",
+    "versionCode":  10415,
+    "versionName":  "1.4.15",
+    "notes":  "· 修：状态统计漏掉「正在进行中」的那一段——现在今天合计 / 时间线 / 周月年都会算到当前这一刻\n· 通知记录新增「发出」记录：发出去的状态、留言、想法、审批、图片留言，写清内容和成功 / 排队重试\n· 通知记录里重复到达的日志同一条 5 分钟只记一次，不再刷屏\n\n—— 1.4.14 的主要更新 ——\n· 审批请求像留言一样弹出自绘弹窗 + 小人气泡；重连不再重弹旧审批\n· 审批记录默认 3 条 + 展开全部；发起审批按钮改「申请」，可配图\n· 点「确定」发布状态一定通知对方（内容没变也提醒）\n· 状态选项按使用频率排序；统计可点日期开日历选一天\n· 相册已选作背景的图再选有提示；表情面板滑动不带动整页\n· 特殊日子（生日/纪念日/整百天/节日）有庆祝装饰",
     "apk":  {
-                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.14.apk",
-                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.14.apk"
+                "z":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-Z-1.4.15.apk",
+                "l":  "https://gh-proxy.com/https://raw.githubusercontent.com/Jerry-zzr-666/shishixv/main/ZandL-L-1.4.15.apk"
             }
 }
